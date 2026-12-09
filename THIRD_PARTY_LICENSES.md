@@ -19,7 +19,7 @@ Installed in the production app (from `requirements.lock.txt` / npm production d
 | cffi | 2.1.1 | python | MIT-0 |
 | charset-normalizer | 3.5.3 | python | MIT |
 | click | 8.5.1 | python | BSD-3-Clause |
-| cryptography | 50.0.2 | python | Apache-2.0 OR BSD-3-Clause |
+| cryptography | 51.0.1 | python | Apache-2.0 OR BSD-3-Clause |
 | docstring_parser | 0.18.0 | python | MIT; MIT License |
 | Flask | 3.1.3 | python | BSD-3-Clause |
 | flask-cors | 6.0.5 | python | MIT |
@@ -34,7 +34,7 @@ Installed in the production app (from `requirements.lock.txt` / npm production d
 | httpcore | 1.0.9 | python | BSD-3-Clause |
 | httpcore2 | 2.18.1 | python | BSD-3-Clause |
 | httplib2 | 0.32.1 | python | MIT; MIT License |
-| httpx | 0.28.1 | python | BSD License; BSD-3-Clause |
+| httpx | 0.29.0 | python | BSD-3-Clause |
 | httpx2 | 2.18.1 | python | BSD-3-Clause |
 | idna | 3.21 | python | BSD-3-Clause |
 | itsdangerous | 2.2.0 | python | BSD License |
