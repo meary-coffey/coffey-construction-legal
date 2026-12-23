@@ -11,7 +11,7 @@ Installed in the production app (from `requirements.lock.txt` / npm production d
 |---|---|---|---|
 | alembic | 1.20.1 | python | MIT |
 | annotated-types | 0.8.0 | python | MIT |
-| anthropic | 2.24.0 | python | Apache Software License; Apache-2.0 |
+| anthropic | 2.25.0 | python | Apache Software License; Apache-2.0 |
 | anyio | 4.16.0 | python | MIT |
 | bcrypt | 5.1.0 | python | Apache-2.0 |
 | blinker | 1.9.0 | python | MIT License |
@@ -43,7 +43,7 @@ Installed in the production app (from `requirements.lock.txt` / npm production d
 | Mako | 1.4.3 | python | MIT |
 | MarkupSafe | 3.0.4 | python | BSD-3-Clause |
 | oauthlib | 4.0.1 | python | BSD-3-Clause |
-| openai | 3.74.1 | python | Apache-2.0 |
+| openai | 3.76.1 | python | Apache-2.0 |
 | opentelemetry-api | 1.46.2 | python | Apache-2.0 |
 | pillow | 13.0.0 | python | MIT-CMU |
 | proto-plus | 1.29.0 | python | Apache 2.0; Apache Software License |
@@ -56,7 +56,7 @@ Installed in the production app (from `requirements.lock.txt` / npm production d
 | pydantic_core | 2.50.5 | python | MIT |
 | PyJWT | 2.15.1 | python | MIT |
 | pyparsing | 3.3.4 | python | MIT |
-| reportlab | 5.1.3 | python | BSD License; BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc. |
+| reportlab | 5.2.0 | python | BSD License; BSD license (see license.txt for details), Copyright (c) 2000-2025, ReportLab Inc. |
 | requests | 2.34.2 | python | Apache Software License; Apache-2.0 |
 | requests-oauthlib | 2.0.0 | python | BSD License; ISC |
 | sniffio | 1.3.1 | python | Apache Software License; MIT License; MIT OR Apache-2.0 |
@@ -92,8 +92,8 @@ Used only to run tests and audits on developer machines and in CI (from `require
 | platformdirs | 4.16.0 | python | MIT |
 | pluggy | 1.7.0 | python | MIT; MIT License |
 | py-serializable | 2.2.0 | python | Apache Software License; Apache-2.0 |
-| Pygments | 2.21.0 | python | BSD-2-Clause |
-| pypdf | 6.21.4 | python | BSD-3-Clause |
+| Pygments | 2.21.1 | python | BSD-2-Clause |
+| pypdf | 7.2.0 | python | BSD-3-Clause |
 | pytest | 9.2.0 | python | MIT |
 | rich | 15.0.0 | python | MIT; MIT License |
 | sortedcontainers | 2.4.0 | python | Apache 2.0; Apache Software License |
